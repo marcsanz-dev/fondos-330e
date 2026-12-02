@@ -1,0 +1,186 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Fondos 0824 LMM</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+  /* Layout: una sola columna tipo garaje nocturno; las tres láminas como cartas verticales que encajan en el móvil */
+  :root {
+    --bg: #0f1114;
+    --panel: #181b20;
+    --line: #2a2f37;
+    --fg: #eef1f5;
+    --muted: #9aa3ae;
+    --accent: #1c69d4;
+    --accent-2: #e22718;
+    --plate-bg: #f4f5f7;
+    --plate-fg: #121417;
+    --plate-eu: #0b3d91;
+    --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+    --body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--body);
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding-block: 32px 56px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 32px;
+  }
+  header { display: grid; gap: 14px; }
+  .stripe { display: flex; gap: 4px; height: 6px; width: 96px; }
+  .stripe span { flex: 1; border-radius: 1px; }
+  .stripe span:nth-child(1) { background: #6fb7e9; }
+  .stripe span:nth-child(2) { background: var(--accent); }
+  .stripe span:nth-child(3) { background: var(--accent-2); }
+  h1 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(2.4rem, 8vw, 4rem);
+    line-height: 0.95;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .lead { margin: 0; color: var(--muted); max-width: 60ch; }
+  .plate {
+    display: inline-flex;
+    align-items: stretch;
+    width: max-content;
+    border: 2px solid #2b2f36;
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--plate-bg);
+    color: var(--plate-fg);
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 0.06em;
+  }
+  .plate .eu {
+    background: var(--plate-eu);
+    color: #fff;
+    font-size: 0.8rem;
+    display: grid;
+    place-items: end center;
+    padding: 4px 6px;
+  }
+  .plate .num { padding: 2px 12px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; width: 100%; } }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+    display: grid;
+    gap: 12px;
+    min-width: 0;
+  }
+  .shot {
+    aspect-ratio: 1080 / 2340;
+    width: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    background: #000;
+  }
+  .meta { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .meta h2 {
+    font-family: var(--display);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 1.4rem;
+    margin: 0;
+  }
+  .meta small { color: var(--muted); font-variant-numeric: tabular-nums; }
+  a.dl {
+    font: 600 1rem var(--body);
+    color: #fff;
+    background: var(--accent);
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    cursor: pointer; text-align: center; text-decoration: none;
+  }
+  a.dl:hover { filter: brightness(1.1); }
+  a.dl:focus-visible { outline: 3px solid #6fb7e9; outline-offset: 2px; }
+  a.dl[disabled] { opacity: 0.6; cursor: default; }
+  .status { min-height: 1.2em; font-size: 0.9rem; color: var(--muted); margin: 0; }
+  .status.hint { color: var(--fg); background: #1f2a3a; border-left: 3px solid var(--accent); border-radius: 6px; padding: 10px 12px; font-size: 0.95rem; }
+  .howto {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+    display: grid;
+    gap: 10px;
+    max-width: 65ch;
+  }
+  .howto h3 {
+    font-family: var(--display);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 1rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .howto ol { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
+  footer { color: var(--muted); font-size: 0.9rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .card { transition: transform .2s ease; }
+    .card:hover { transform: translateY(-2px); }
+  }
+</style><style>body{margin:0}</style></head><body>
+
+<div class="wrap">
+  <header>
+    <div class="stripe" aria-hidden="true"><span></span><span></span><span></span></div>
+    <h1>Feliz Navidad, papá</h1>
+    <div class="plate" aria-label="Matrícula 0824 LMM"><span class="eu">E</span><span class="num">0824 LMM</span></div>
+    <p class="lead">Tu 330e en tres versiones, con la forma exacta de la pantalla de tu móvil. Elige la que más te guste, o las tres.</p>
+  </header>
+
+  <section class="grid" aria-label="Fondos de pantalla">
+    <article class="card">
+      <img class="shot" src="mini_realista.jpg" srcset="mini_realista.jpg 360w, realista.jpg 1440w" sizes="(max-width:760px) 92vw, 320px" alt="BMW 330e negro derrapando sobre gravilla al atardecer">
+      <div class="meta"><h2>Atardecer</h2><small>1440 × 3120</small></div>
+      <a class="dl" href="realista.jpg" download="BMW_330e_atardecer.jpg">Descargar</a>
+    </article>
+    <article class="card">
+      <img class="shot" src="mini_noche.jpg" srcset="mini_noche.jpg 360w, noche.jpg 1440w" sizes="(max-width:760px) 92vw, 320px" alt="BMW 330e negro de noche con los faros encendidos">
+      <div class="meta"><h2>Noche</h2><small>1440 × 3120</small></div>
+      <a class="dl" href="noche.jpg" download="BMW_330e_noche.jpg">Descargar</a>
+    </article>
+    <article class="card">
+      <img class="shot" src="mini_caricatura.jpg" srcset="mini_caricatura.jpg 360w, caricatura.jpg 1440w" sizes="(max-width:760px) 92vw, 320px" alt="Ilustración del BMW 330e negro">
+      <div class="meta"><h2>Ilustración</h2><small>1440 × 3120</small></div>
+      <a class="dl" href="caricatura.jpg" download="BMW_330e_ilustracion.jpg">Descargar</a>
+    </article>
+  </section>
+
+  <section class="howto">
+    <h3>Cómo ponerlo de fondo en tu Samsung</h3>
+    <ol>
+      <li id="step1">Pulsa <strong>Descargar</strong> en la que quieras y acepta.</li>
+      <li>Abre <strong>Galería</strong>, entra en la imagen y toca los tres puntos (⋮).</li>
+      <li>Elige <strong>Fijar como fondo</strong> y luego pantalla de bloqueo, de inicio o las dos.</li>
+    </ol>
+  </section>
+
+  <footer>Con cariño · Navidad 2026</footer>
+</div>
+
+
+</body></html>
